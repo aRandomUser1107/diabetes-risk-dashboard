@@ -148,9 +148,9 @@ elif page == "Model Accuracy":
         st.subheader("Random Forest")
 
         col1, col2, col3 = st.columns(3)
-        col1.metric("Accuracy", "94.6%")
+        col1.metric("Accuracy", "93.2%")
         col2.metric("Precision", "94%")
-        col3.metric("Recall", "99%")
+        col3.metric("Recall", "98%")
 
         st.success("Model dengan performa yang lebih baik.")
 
@@ -169,9 +169,9 @@ elif page == "Model Accuracy":
 
         summary_df = pd.DataFrame({
             "Model": ["Random Forest", "Decision Tree"],
-            "Accuracy (%)": [94.6, 90.5],
+            "Accuracy (%)": [93.2, 90.5],
             "Precision (%)": [94, 95],
-            "Recall (%)": [99, 94]
+            "Recall (%)": [98, 94]
         })
 
         st.dataframe(summary_df, use_container_width=True)
